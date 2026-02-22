@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "CalculodeIdadeC#": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
